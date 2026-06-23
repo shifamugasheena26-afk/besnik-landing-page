@@ -29,6 +29,7 @@ a{
 .ssc-heading p{
     color:#426666;
     line-height: 1.8;
+    margin-bottom: 20px;
 
 }
 body{font-family: "Poppins", sans-serif;}
@@ -94,17 +95,22 @@ main{
 .brand{
     padding:100px 0px;
 }
+.brand h2{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.brand-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+}
 .brand-wrapper h2{
     text-align: center;
     font-size: 16px;
     margin-bottom: 80px;
     text-transform: uppercase;
     color:#B2B7BE;
-}
-.brand-wrapper > div{
-    display: flex;
-    justify-content: space-between;
-    text-align: center;
 }
 /* solution start */
 .solution{
@@ -178,11 +184,12 @@ text-transform: uppercase;
 .social-media-wrapper2{
     display: flex;
     justify-content: space-between;
-    padding:0px 80px;
+    flex-wrap: wrap;
 }
+
 .social-media-wrapper2 h3{
     font-size:40px ;
-    margin-top: 50px;
+    margin-top: 10px;
 }
 .social-media-wrapper2 span{
     color:#7B9292;
@@ -190,7 +197,9 @@ text-transform: uppercase;
 /* ads start */
 .ads{
     padding:100px 0px;
+    
 }
+
 .ads-wrapper2{
     padding:100px 0px;
 }
@@ -246,7 +255,8 @@ text-transform: uppercase;
 }
 .star-wrapper > div{
     width:50%;
-    margin:80px;   
+    margin:80px;  
+     
 }
 .star-wrapper > div:nth-child(2){
     text-align: center;
@@ -316,6 +326,7 @@ footer{
 }
 .footer-wrapper a {
     color:#333333;
+
 }
 .footer-wrapper > div > div{
     display: flex;
@@ -327,13 +338,89 @@ footer{
     font-size: 11px;
     margin-bottom: 80px;
 }
-@media (max-width: 800px) {
-    .header-wrapper nav {
-        display: none !important;
-    }
+@media (max-width:992px){
     .brand-wrapper > div {
+        width:30%;
+        text-align:center;
+    }
+    .ads-wrapper2 > div{
         flex-wrap: wrap;
+        gap:50px;
         justify-content: center;
-        gap: 30px;
+    }
+   .ads-wrapper2 > div> div:nth-child(1),.ads-wrapper2 > div > div:nth-child(2){
+        width:45%;
+    }
+    .ads-wrapper2 > div > div:nth-child(3){
+        width:45%;
+        margin-top: 40px;
     }
 }
+@media (max-width:752px){
+    .brand-wrapper > div {
+        width:50%;
+    }
+}
+@media (max-width:768px){
+    .header-wrapper nav{
+        display:none !important;
+    }
+    .banner-wrapper h1{
+        font-size:64px;
+    }
+    .solution-wrapper-2 > div{
+        flex-direction: column !important;
+        text-align: center;
+    }
+    .solution-wrapper-2 >div > div:nth-child(2){
+        text-align: center;
+        margin:40px 0px;
+    }
+    .solution-wrapper-2 >div:nth-child(2) > div:last-child{
+        text-align: center;
+    }
+    .solution-wrapper-2 a{
+        justify-content: center;
+    }
+    .ssc-heading h1{
+        font-size: 30px !important;
+    }
+    .ads-wrapper2 > div> div:nth-child(1),.ads-wrapper2 > div > div:nth-child(2),.ads-wrapper2 > div > div:nth-child(3){
+        width:80%;
+        margin-top: 60px;
+    }
+   
+.star-wrapper{
+    flex-direction: column;
+}
+.star-wrapper > div{
+    width:100%;
+    text-align: center;
+}
+.solution-wrapper-2 >div>div{
+    width:100% !important;
+}
+}
+@media (max-width:576px){
+    .brand-wrapper > div {
+        width:100%;
+        margin-bottom: 30px;
+    }
+    .social-media-wrapper2 > div{
+        width:50% !important; 
+    }
+   
+    .footer-wrapper div{
+        flex-direction: column;
+        gap:30px;
+    }
+    .footer-wrapper div > div{
+    flex-direction: row;
+}
+    }
+@media (min-width:768px){
+    .line-break{
+        display:block;
+    }
+}
+
